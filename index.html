@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Indi Junisti ✨</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         LOADER
+    =========================== -->
+
+    <div id="loader">
+
+        <div class="loader-content">
+
+            <h1>Dear Indi 🌸</h1>
+
+            <div class="loading-bar">
+                <span></span>
+            </div>
+
+            <p>Preparing your surprise...</p>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================
+         EFFECT LAYERS
+    =========================== -->
+
+    <div id="stars"></div>
+
+    <div class="fairy-lights">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <div id="sakura-container"></div>
+
+    <div id="hearts-container"></div>
+
+    <!-- ==========================
+         MUSIC PLAYER
+    =========================== -->
+
+    <div class="music-player">
+
+        <button id="toggleMusic">
+            🎵
+        </button>
+
+    </div>
+
+    <!-- ==========================
+         AUDIO
+    =========================== -->
+
+    <audio id="bgMusic" loop>
+
+        <source src="music.mp3"
+                type="audio/mpeg">
+
+    </audio>
+
+    <!-- ==========================
+         LETTER SCREEN
+    =========================== -->
+
+    <section id="letter-screen">
+
+        <div class="envelope">
+
+            <div class="letter">
+
+                <h2>Untuk Indi 🌸</h2>
+
+                <p>
+                    Ada sesuatu yang ingin kusampaikan...
+                </p>
+
+                <button id="openDiary">
+                    Buka Diary ✨
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         COVER
+    =========================== -->
+
+    <section id="cover"
+             class="hidden">
+
+        <div class="cover-card">
+
+            <h1>Dear Indi 🌸</h1>
+
+            <h3>A Birthday Diary</h3>
+
+            <p>
+
+                Sebuah kumpulan kenangan,
+                doa,
+                dan harapan yang kutulis
+                khusus untukmu.
+
+            </p>
+
+            <button id="startBook">
+
+                Mulai Membaca 📖
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         BOOK
+    =========================== -->
+
+    <main id="bookSection"
+          class="hidden">
+
+        <div class="book-container">
+
+            <div class="book">
+
+                <!-- PAGE 1 -->
+
+                <div class="page active">
+
+                    <div class="left-page">
+
+                        <img src="foto1.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>🌸 Selamat Ulang Tahun</h2>
+
+                        <p class="typing"
+                           data-text="Selamat ulang tahun sistt. Hari ini bukan hanya tentang bertambahnya usia, tetapi tentang semua perjuangan, tawa, dan pencapaian yang telah berhasil kamu lewati.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 2 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto2.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>✨ Tentang Dirimu</h2>
+
+                        <p class="typing"
+                           data-text="Kamu mungkin tidak selalu menyadari betapa berharganya dirimu. Tetapi percayalah, kehadiranmu membawa kebahagiaan bagi banyak orang.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 3 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto3.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>💖 Persahabatan</h2>
+
+                        <p class="typing"
+                           data-text="Terima kasih sudah menjadi sahabat yang selalu ada. Untuk setiap cerita, tawa, dan dukungan yang pernah kamu berikan, semuanya sangat berarti.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 4 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto4.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>🌷 Harapan</h2>
+
+                        <p class="typing"
+                           data-text="Semoga setiap langkah yang kamu ambil membawa kebahagiaan baru. Semoga impianmu perlahan menjadi kenyataan.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 5 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto5.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>✨ Jangan Menyerah</h2>
+
+                        <p class="typing"
+                           data-text="Saat hidup terasa berat, ingatlah bahwa kamu sudah berhasil melewati banyak hal yang sebelumnya kamu kira tidak akan mampu kamu lewati.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 6 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto6.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>🌸 Tetap Bersinar</h2>
+
+                        <p class="typing"
+                           data-text="Kamu memiliki cahaya yang membuat orang lain nyaman berada di dekatmu. Jangan pernah kehilangan itu.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 7 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto7.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>🎓 Untuk Masa Depan</h2>
+
+                        <p class="typing"
+                           data-text="Semoga semua rencana yang sedang kamu susun berjalan dengan baik dan membawa hasil terbaik.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 8 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto8.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>💌 Pesan Kecil</h2>
+
+                        <p class="typing"
+                           data-text="Jangan terlalu keras pada dirimu sendiri. Kamu sudah melakukan yang terbaik dan itu lebih dari cukup.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 9 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto9.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>🌹 Terima Kasih</h2>
+
+                        <p class="typing"
+                           data-text="Terima kasih telah menjadi Indi yang selalu kuat, baik, dan membawa warna bagi banyak orang di sekitarmu.">
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PAGE 10 -->
+
+                <div class="page">
+
+                    <div class="left-page">
+
+                        <img src="foto10.jpg"
+                             class="memory-photo">
+
+                    </div>
+
+                    <div class="right-page">
+
+                        <h2>🎂 Happy Birthday Indi 🎂</h2>
+
+                        <p class="typing"
+                           data-text="Terima kasih telah menjadi bagian dari banyak cerita indah. Semoga semua doa baik menemukan jalannya menuju dirimu. Semoga kebahagiaan selalu menemanimu.">
+                        </p>
+
+                        <button id="celebrateBtn">
+
+                            🎉 Rayakan
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- NAVIGATION -->
+
+            <div class="navigation">
+
+                <button id="prevBtn">
+
+                    ⬅ Sebelumnya
+
+                </button>
+
+                <div id="pageCounter">
+
+                    1 / 10
+
+                </div>
+
+                <button id="nextBtn">
+
+                    Selanjutnya ➡
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

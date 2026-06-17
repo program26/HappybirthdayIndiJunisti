@@ -1,0 +1,608 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --primary:#ff4f92;
+    --secondary:#ff79b0;
+    --soft-pink:#ffd6e7;
+    --soft-bg:#fff7fb;
+    --text:#555;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    background:
+    linear-gradient(
+        -45deg,
+        #ffd6e7,
+        #fff0f6,
+        #ffe4ef,
+        #ffd0e4
+    );
+
+    background-size:400% 400%;
+    animation:bgMove 15s ease infinite;
+}
+
+/* ========================================
+   LOADER
+======================================== */
+
+#loader{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ffe4ef,
+        #fff7fb
+    );
+
+    z-index:99999;
+    transition:.8s;
+}
+
+.loader-content{
+    text-align:center;
+}
+
+.loader-content h1{
+    font-family:'Playfair Display',serif;
+    color:var(--primary);
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.loading-bar{
+    width:250px;
+    height:10px;
+    background:#fff;
+    border-radius:50px;
+    overflow:hidden;
+    margin:auto;
+}
+
+.loading-bar span{
+    display:block;
+    width:0%;
+    height:100%;
+    background:
+    linear-gradient(
+        90deg,
+        #ff4f92,
+        #ffb3d1
+    );
+
+    animation:loading 2.5s linear forwards;
+}
+
+@keyframes loading{
+    100%{
+        width:100%;
+    }
+}
+
+/* ========================================
+   BACKGROUND
+======================================== */
+
+@keyframes bgMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+#stars{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+}
+
+/* ========================================
+   FAIRY LIGHTS
+======================================== */
+
+.fairy-lights{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    z-index:10;
+    pointer-events:none;
+}
+
+.fairy-lights span{
+    width:14px;
+    height:14px;
+    border-radius:50%;
+    background:white;
+
+    box-shadow:
+    0 0 10px white,
+    0 0 20px pink,
+    0 0 40px pink;
+
+    animation:blink 2s infinite alternate;
+}
+
+@keyframes blink{
+
+    from{
+        opacity:.3;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+/* ========================================
+   MUSIC BUTTON
+======================================== */
+
+.music-player{
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:999;
+}
+
+.music-player button{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    font-size:1.3rem;
+    backdrop-filter:blur(15px);
+}
+
+/* ========================================
+   HIDDEN
+======================================== */
+
+.hidden{
+    display:none !important;
+}
+
+/* ========================================
+   LETTER SCREEN
+======================================== */
+
+#letter-screen{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.envelope{
+    width:340px;
+    height:230px;
+    position:relative;
+    background:white;
+    border-radius:15px;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.15);
+}
+
+.envelope::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:#ffc7dd;
+
+    clip-path:
+    polygon(
+        0 0,
+        50% 55%,
+        100% 0
+    );
+}
+
+.letter{
+    position:absolute;
+    left:50%;
+    top:-35px;
+    transform:translateX(-50%);
+
+    width:90%;
+    padding:25px;
+
+    background:white;
+    border-radius:20px;
+    text-align:center;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.1);
+}
+
+.letter h2{
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+/* ========================================
+   COVER
+======================================== */
+
+#cover{
+    position:fixed;
+    inset:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.cover-card{
+    width:90%;
+    max-width:750px;
+    padding:60px;
+    text-align:center;
+
+    border-radius:35px;
+
+    background:
+    rgba(255,255,255,.3);
+
+    backdrop-filter:blur(25px);
+
+    box-shadow:
+    0 20px 60px rgba(255,105,180,.2);
+}
+
+.cover-card h1{
+    font-size:5rem;
+    color:var(--primary);
+    font-family:'Playfair Display',serif;
+}
+
+.cover-card h3{
+    color:#d94885;
+    margin-bottom:20px;
+}
+
+.cover-card p{
+    line-height:2;
+    color:var(--text);
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+button{
+    border:none;
+    cursor:pointer;
+
+    padding:15px 30px;
+
+    border-radius:50px;
+
+    margin-top:20px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ff4f92,
+        #ff7ab3
+    );
+
+    color:white;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(255,95,158,.4);
+}
+
+/* ========================================
+   BOOK SECTION
+======================================== */
+
+#bookSection{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.book-container{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* ========================================
+   BOOK
+======================================== */
+
+.book{
+    width:min(95vw,1100px);
+    aspect-ratio:16/9;
+    position:relative;
+}
+
+/* ========================================
+   PAGE
+======================================== */
+
+.page{
+    position:absolute;
+    inset:0;
+
+    display:none;
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    background:white;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.12);
+}
+
+.page::before{
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+    top:0;
+
+    width:4px;
+    height:100%;
+
+    transform:translateX(-50%);
+
+    background:
+    linear-gradient(
+        to bottom,
+        #ddd,
+        #bbb,
+        #ddd
+    );
+}
+
+.page.active{
+    display:flex;
+    animation:flipPage .8s ease;
+}
+
+@keyframes flipPage{
+
+    from{
+        opacity:0;
+        transform:translateX(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+/* ========================================
+   LEFT PAGE
+======================================== */
+
+.left-page{
+    width:40%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #fff7fb,
+        #ffeef5
+    );
+}
+
+/* ========================================
+   PHOTO
+======================================== */
+
+.memory-photo{
+    width:85%;
+    max-width:280px;
+    height:88%;
+
+    object-fit:cover;
+
+    background:white;
+
+    padding:12px;
+
+    border-radius:18px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.15);
+
+    transition:.4s;
+}
+
+.memory-photo:hover{
+    transform:scale(1.03);
+}
+
+/* ========================================
+   RIGHT PAGE
+======================================== */
+
+.right-page{
+    width:60%;
+    height:100%;
+
+    padding:45px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.right-page h2{
+    font-size:2rem;
+    color:var(--primary);
+    margin-bottom:20px;
+    font-family:'Playfair Display',serif;
+}
+
+.right-page p{
+    font-size:1rem;
+    line-height:2;
+    color:var(--text);
+}
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.navigation{
+    width:min(95vw,1100px);
+
+    margin-top:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:10px;
+}
+
+.navigation button{
+    min-width:140px;
+}
+
+#pageCounter{
+    background:white;
+
+    padding:12px 20px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.08);
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media(max-width:768px){
+
+    .book{
+        width:120vw;
+        max-width:none;
+
+        transform:scale(.75);
+        transform-origin:center center;
+    }
+
+    .navigation{
+        width:95%;
+        margin-top:-20px;
+    }
+
+    .navigation button{
+        min-width:auto;
+        font-size:12px;
+        padding:10px 14px;
+    }
+
+    .right-page{
+        padding:25px;
+    }
+
+    .right-page h2{
+        font-size:1.3rem;
+    }
+
+    .right-page p{
+        font-size:.8rem;
+        line-height:1.6;
+    }
+
+    .memory-photo{
+        max-width:170px;
+    }
+
+    .cover-card{
+        padding:35px;
+    }
+
+    .cover-card h1{
+        font-size:3rem;
+    }
+}
+
+/* ========================================
+   SMALL PHONE
+======================================== */
+
+@media(max-width:480px){
+
+    .book{
+        width:135vw;
+        transform:scale(.68);
+    }
+
+    .navigation{
+        margin-top:-60px;
+        gap:5px;
+    }
+
+    .navigation button{
+        font-size:11px;
+        padding:8px 10px;
+    }
+
+    #pageCounter{
+        font-size:12px;
+        padding:8px 12px;
+    }
+
+}
